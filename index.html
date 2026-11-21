@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IWS Scheduler Quiz · SCH-102 Practice Questions</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner"><span class="home">IWS Scheduler Quiz</span></div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">HCL Certified Scheduler (HWA 10.2) · SCH-102</p>
+    <h1>IBM Workload Scheduler V10.2.8 練習題</h1>
+    <p class="desc">每份教材 50 題英文單選題，附中文答案說明，共 9 份、450 題。</p>
+  </section>
+  <ul class="cards">
+  <li><a class="card" href="s0.html">
+    <span class="tag">S0</span>
+    <span class="card-title">Overview</span>
+    <span class="card-desc">產品架構、工作站類型、排程物件、Production 流程與 10.2.8 新功能</span>
+    <span class="card-meta" data-key="S0">50 題</span>
+  </a></li>
+  <li><a class="card" href="s1.html">
+    <span class="tag">S1</span>
+    <span class="card-title">Scheduling Objects</span>
+    <span class="card-desc">Workstation、Job、Job Stream、Run Cycle、時間限制、變數、Critical Job 與 WAT</span>
+    <span class="card-meta" data-key="S1">50 題</span>
+  </a></li>
+  <li><a class="card" href="s2.html">
+    <span class="tag">S2</span>
+    <span class="card-title">Dependencies</span>
+    <span class="card-desc">Follows、Matching、Resource、File、Prompt、Conditional、Join 與 Cross Dependency</span>
+    <span class="card-meta" data-key="S2">50 題</span>
+  </a></li>
+  <li><a class="card" href="s3a.html">
+    <span class="tag">S3A</span>
+    <span class="card-title">Plan Lifecycle</span>
+    <span class="card-desc">Plan 的種類、JnextPlan、Final Job Stream、Carry Forward 與計畫維運</span>
+    <span class="card-meta" data-key="S3A">50 題</span>
+  </a></li>
+  <li><a class="card" href="s3b.html">
+    <span class="tag">S3B</span>
+    <span class="card-title">Planning Supplement</span>
+    <span class="card-desc">Preproduction Plan、Trial 與 Forecast Plan、planman 與 Plan 全域選項</span>
+    <span class="card-meta" data-key="S3B">50 題</span>
+  </a></li>
+  <li><a class="card" href="s4.html">
+    <span class="tag">S4</span>
+    <span class="card-title">Events</span>
+    <span class="card-desc">Event Rule、Event 與動作類型、部署管理、自訂 Event 與 DWC 操作</span>
+    <span class="card-meta" data-key="S4">50 題</span>
+  </a></li>
+  <li><a class="card" href="s5a.html">
+    <span class="tag">S5A</span>
+    <span class="card-title">composer Commands</span>
+    <span class="card-desc">composer 環境、物件建立與編輯、查詢匯出、Folder、鎖定與刪除</span>
+    <span class="card-meta" data-key="S5A">50 題</span>
+  </a></li>
+  <li><a class="card" href="s5b.html">
+    <span class="tag">S5B</span>
+    <span class="card-title">Workload Designer</span>
+    <span class="card-desc">Graphical Designer、Workspace、Palette、Job 設計、Assets 與 Event Rule</span>
+    <span class="card-meta" data-key="S5B">50 題</span>
+  </a></li>
+  <li><a class="card" href="s6.html">
+    <span class="tag">S6</span>
+    <span class="card-title">Reporting</span>
+    <span class="card-desc">指令列報表、DWC 預設報表、Batch Reports、Custom SQL 與 BIRT</span>
+    <span class="card-meta" data-key="S6">50 題</span>
+  </a></li>
+  </ul>
+</main>
+<footer class="foot"><div class="wrap">練習題依 IWS V10.2.8 SCH-102 系列教材編寫，非 HCL 或 IBM 官方考題。</div></footer>
+<script>
+document.querySelectorAll('.card-meta').forEach(function(el){
+  try {
+    var s = JSON.parse(localStorage.getItem('iwsquiz-' + el.dataset.key) || 'null');
+    if (s && s.graded) el.textContent = '50 題 · 上次得分 ' + s.score + ' / 50';
+  } catch (e) {}
+});
+</script>
+</body>
+</html>
