@@ -14,7 +14,7 @@
   <section class="hero">
     <p class="eyebrow">HCL Certified Scheduler (HWA 10.2)</p>
     <h1>HCL Certified Scheduler (HWA 10.2)</h1>
-    <p class="desc">每份教材 50 題英文單選題，附中文答案說明，共 9 份、450 題。</p>
+    <p class="desc">共 9 份、447 題英文單選題（S1 47 題，其餘每份 50 題），附中文答案說明。</p>
   </section>
   <ul class="cards">
   <li><a class="card" href="s0.html">
@@ -27,7 +27,7 @@
     <span class="tag">S1</span>
     <span class="card-title">Scheduling Objects</span>
     <span class="card-desc">Workstation、Job、Job Stream、Run Cycle、時間限制、變數、Critical Job 與 WAT</span>
-    <span class="card-meta" data-key="S1">50 題</span>
+    <span class="card-meta" data-key="S1" data-total="47">47 題</span>
   </a></li>
   <li><a class="card" href="s2.html">
     <span class="tag">S2</span>
@@ -78,7 +78,8 @@
 document.querySelectorAll('.card-meta').forEach(function(el){
   try {
     var s = JSON.parse(localStorage.getItem('iwsquiz-' + el.dataset.key) || 'null');
-    if (s && s.graded) el.textContent = '50 題 · 上次得分 ' + s.score + ' / 50';
+    var total = el.dataset.total || '50';
+    if (s && s.graded) el.textContent = total + ' 題 · 上次得分 ' + s.score + ' / ' + total;
   } catch (e) {}
 });
 </script>
